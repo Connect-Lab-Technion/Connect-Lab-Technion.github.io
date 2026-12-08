@@ -1,0 +1,86 @@
+{
+  "two_anchors": {
+    "file": "two_anchors.mp4",
+    "sha256": "c8eac4fd9cd1f534b01cfcfc3bb72514bce8e88733f2a6090db7942ab0a27efc",
+    "bytes": 669456,
+    "media": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "28.000000"
+      }
+    }
+  },
+  "network": {
+    "file": "network.mp4",
+    "sha256": "21b681b3cf73708309f66a5d7bbfdc65cc4949be4c45e523d262ba74029fbcf5",
+    "bytes": 954460,
+    "media": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "28.000000"
+      }
+    }
+  },
+  "collinear": {
+    "file": "collinear.mp4",
+    "sha256": "ef70c47ba65e9e668a052a856e1cc4ba2b2effa9f2f4c593c01876eb5ecc1d88",
+    "bytes": 495595,
+    "media": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "28.000000"
+      }
+    }
+  },
+  "noisy": {
+    "file": "noisy.mp4",
+    "sha256": "2952ff74f3fb5f513455d5e26fa2a76d6947b160f8333b4db1e07035f99d42e7",
+    "bytes": 849231,
+    "media": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "28.000000"
+      }
+    }
+  }
+}

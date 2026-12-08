@@ -42,6 +42,8 @@ Multi-agent systems are composed of dynamic units that interact through sensing,
 
 ### Lecture demonstrations
 
+[Sensor network localization](/courses/multi-agent-systems/localization/): watch estimates converge using fixed anchors, compare a sparse 25-node network with noisy bearings, and see why collinear geometry can leave positions ambiguous.
+
 [Directed distance-based formation control](/courses/multi-agent-systems/directed-formation-control/): compare reciprocal and directed correction, observe an unstable formation, and stabilize it by adjusting the edge gains.
 
 [Bearing-based formation control](/courses/multi-agent-systems/bearing-based-formation-control/): explore signed scale and leader placement, compare acceleration feedback, and watch translating and scaling formations in 2D and 3D.
