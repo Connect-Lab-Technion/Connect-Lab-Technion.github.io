@@ -16,7 +16,7 @@ Yue_TAC26:
 Theran_TAC26:
   summary: We develop a geometric framework for distancebased formation control that separates the evolution of interagent distances from its realization by compatible node motions, reducing the stability problem to the edge space.  We show that local exponential convergence of the edge dynamics implies local exponential convergence of the formation, and that stability is certified by spectral properties of a linear edge operator.  We introduce a hierarchy of generic spectral properties — weak admissibility, admissibility, and strong admissibility — that provide necessary conditions for local exponential stability.
   pdf: "/Publications/Theran_TAC26.pdf"
-Barkai2026_ECC:
+Barkai2026_MTNS:
   summary: We propose a distributed two-degrees-of-freedom (2DOF) architecture for driving autonomous, possibly heterogeneous, agents to agreement.  The scheme mirrors classical servo structures, separating local feedback from network filtering.  This separation enables independent network-filter design for prescribed noise attenuation and allows controller heterogeneity to reject local disturbances, including disturbances exciting unstable agreement poles – which is known to be impossible via standard diffusive couplings.
   pdf: "/Publications/Barkai_MTNS2026.pdf"
   figure: "/img/publications/snapshots/Barkai2026_ECC.jpg"
@@ -39,7 +39,7 @@ GoldgraberCasspi_IFAC26:
   summary: This paper presents a geometric input-output analysis of hidden modes in distancebased formation control.  We study the linearized dynamics under a gradient control law to characterize the system’s structural limitations and their dynamic consequences.  Our main contribution is a unified geometric framework for uncontrollable modes.
   pdf: "/Publications/GoldgraberCasspi_IFAC26.pdf"
   figure: "/img/publications/snapshots/GoldgraberCasspi_IFAC26.jpg"
-Barkai2026_ECD:
+Barkai2026_ECC:
   summary: We propose a distributed two-degrees-of-freedom (2DOF) architecture for driving autonomous, possibly heterogeneous, agents to agreement.  The scheme mirrors classical servo structures, separating local feedback from network filtering.  This separation enables independent network-filter design for prescribed noise attenuation and allows controller heterogeneity to reject local disturbances, including disturbances exciting unstable agreement poles – which is known to be impossible via standard diffusive couplings.
   pdf: "/Publications/Barkai_ECC26.pdf"
   figure: "/img/publications/snapshots/Barkai2026_ECD.jpg"
